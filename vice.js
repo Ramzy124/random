@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+let jsValue = `<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -306,10 +306,10 @@ Fullscreen</a>
         { name: "Angry Birds Chrome", url: "/apps/angry-birds-chrome/" }
     ];
 
-    const currentPath = window.location.pathname.replace(/\/+$/, "");
+    const currentPath = window.location.pathname.replace(/\\/+$/, "");
 
     const availableApps = allApps.filter(app => {
-        const appPath = app.url.replace(/\/+$/, "");
+        const appPath = app.url.replace(/\\/+$/, "");
         return !currentPath.includes(appPath);
     });
 
@@ -324,7 +324,7 @@ Fullscreen</a>
     if(listContainer) {
         let html = '';
         selectedApps.forEach(app => {
-            html += `<li><a href="${app.url}">${app.name}</a></li>`;
+            html += \`<li><a href="${app.url}">${app.name}</a></li>\`;
         });
         listContainer.innerHTML = html;
     }
@@ -636,3 +636,4 @@ Fullscreen</a>
 </body>
 
 </html>
+`;
