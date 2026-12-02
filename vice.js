@@ -1,6 +1,8 @@
-let jsValue = `<!DOCTYPE html>
+ `<!DOCTYPE html>
 <html lang="en">
-
+<script type="application/javascript" src="./utill.js"></script>
+<script type="application/javascript" src="./namer.js"></script>
+<script type="application/javascript" src="./html2js.js"></script>
 <head>
   <meta charset="UTF-8" />
   <title>Play GTA Vice City Online - Full Web Edition</title>
